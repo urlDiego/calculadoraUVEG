@@ -1,0 +1,73 @@
+body {
+    font-family: 'Segoe UI';
+    background-color: #202020;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100%;
+    margin: 0;
+}
+
+#contenedor__principal {
+    text-align: center;
+}
+
+.clase__titulo {
+    color: #e0e0e0;
+    margin-bottom: 20px;
+    font-size: 36px;
+}
+
+.clase__calculadora {
+    background-color: #353535;
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.clase__pantalla {
+    width: 100%;
+    height: 60px;
+    background-color: #ecf0f1;
+    border: none;
+    border-radius: 5px;
+    margin-bottom: 15px;
+    text-align: right;
+    padding: 10px;
+    font-size: 26px;
+    color: #2c3e50;
+    box-sizing: border-box;
+}
+
+.clase__teclado {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 4px;
+}
+
+.clase__boton {
+    padding: 20px;
+    font-size: 20px;
+    border-radius: 8px;
+    border: 1px solid #34495e;
+    background-color: #34495e;
+    color: white;
+    cursor: pointer;
+}
+
+.clase__operador {
+    background-color: #e67e22;
+}
+
+.clase__boton--especial {
+    background-color: #e74c3c;
+    grid-column: span 1;
+}
+
+.clase__resultado {
+    background-color: #27ae60;
+    grid-row: span 2;
+}
+
+#btn-cero {
+    grid-column: span 3;
+}
